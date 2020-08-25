@@ -11,4 +11,8 @@ Mike C
 * First coded step together?
 
 Travis 
-* Templates for reuseable components 
+* Templates for reuseable components? 
+* Forms render as modals/popups? 
+
+*
+
