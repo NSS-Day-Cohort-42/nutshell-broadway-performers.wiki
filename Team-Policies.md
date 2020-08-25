@@ -8,6 +8,10 @@
 - 2 Reviewers required for approval 
 - Team member who initiates request is one to merge; announce new master on Slack channel 
 
-# Ticket Writing 
+# Ticket
+## Writing
 - Every individual ticket includes a Yes/No based Definition of Done
-- Every ticket assigned to at least one member when created
+- Each ticket has a complexity level?
+## Assignment 
+- Tickets are unassigned in backlog; assigned when moved to "In Progress"
+- Tickets are all either self-assigned or assigned to another teammate with at least verbal consent 
