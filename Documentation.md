@@ -7,4 +7,4 @@
 - CSS Classes/IDs
 - Custom Events
 # Etc.
-- Use port 8088 
+- Use port 8088 for database
