@@ -1,5 +1,9 @@
 # Communication 
 - Slack channel broadway-performers
+- Stand-ups @ 9:30 AM
+- PM checkins: 
+  - 1 PM quickie for afternoon goals etc.
+  - 3:45 for EOD report 
 
 # Breaks
 - Top of the hour: check-in, default for 10min break
