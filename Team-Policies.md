@@ -12,7 +12,7 @@
 - 2 Reviewers required for approval 
 - Team member who initiates request is one to merge; announce new master on Slack channel 
 
-# Ticket
+# Tickets
 ## Writing
 - Every individual ticket includes a Yes/No based Definition of Done
 - Each ticket has a complexity level?
