@@ -1,5 +1,5 @@
 # Communication 
-- Slack
+- Slack channel broadway-performers
 
 # Breaks
 - Top of the hour: check-in, default for 10min break
