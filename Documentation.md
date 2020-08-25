@@ -3,6 +3,7 @@
 ## Color Scheme
 ## Fonts
 # Custom Event Library
+EventHub target class = ".dashboard"
 # Naming Conventions
 - Directories 
 - Files
