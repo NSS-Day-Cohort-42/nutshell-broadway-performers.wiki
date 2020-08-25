@@ -4,3 +4,5 @@
 # Pull Requests 
 - 2 Reviewers required for approval 
 
+# Ticket Writing 
+- Every individual ticket includes a Yes/No based Definition of Done
