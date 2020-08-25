@@ -9,4 +9,5 @@
 - Team member who initiates request is one to merge; announce new master on Slack channel 
 
 # Ticket Writing 
-- Every individual technical ticket includes a Yes/No based Definition of Done
+- Every individual ticket includes a Yes/No based Definition of Done
+- Every ticket assigned to at least one member when created
