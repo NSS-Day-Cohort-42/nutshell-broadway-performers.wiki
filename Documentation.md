@@ -1,13 +1,15 @@
 # Components
 # Style Guide
+## Color Scheme
+## Fonts
 # Custom Event Library
 # Naming Conventions
 - Directories 
 - Files
 - CSS Classes/IDs
 - Custom Events
-# Resources
+# Group Resources
 - [Miro board ](https://miro.com/app/board/o9J_kmqW5OQ=/)
-- //dbDiagram??
+- //dbDiagram
 # Etc.
 - Use port 8088 for database
