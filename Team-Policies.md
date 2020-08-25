@@ -3,7 +3,7 @@
 - Review the Project Boards and To/Do Board first thing AM
 - Stand-ups @ 9:30 AM; share your current work period goal to Slack 
 - PM checkins: 
-  - 1 PM quickie for afternoon goals etc.
+  - 1 PM Slack your status and/or plan for the rest of the day 
   - 3:45 for EOD report 
 
 # Breaks
