@@ -1,1 +1,22 @@
-Welcome to the nutshell-broadway-performers wiki!
+# Communication 
+- Slack channel: broadway-performers
+- Review the Project Boards and To/Do Board first thing AM
+- Stand-ups @ 9:30 AM; share your current work period goal to Slack 
+- PM checkins: 
+  - 1 PM quickie for afternoon goals etc.
+  - 3:45 for EOD report 
+
+# Breaks
+- Top of the hour: check-in, default for 10min break
+
+# Pull Requests 
+- 2 Reviewers required for approval 
+- Team member who initiates request is one to merge; announce new master on Slack channel 
+
+# Tickets
+## Writing
+- Every individual ticket includes a Yes/No based Definition of Done
+- Each ticket has a complexity level?
+## Assignment 
+- Tickets are unassigned in backlog; assigned when moved to "In Progress"
+- Tickets are all either self-assigned or assigned to another teammate with at least verbal consent 
