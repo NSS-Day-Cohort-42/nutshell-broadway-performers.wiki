@@ -1,6 +1,7 @@
 # Communication 
-- Slack channel broadway-performers
-- Stand-ups @ 9:30 AM
+- Slack channel: broadway-performers
+- Review the Project Boards and To/Do Board first thing AM
+- Stand-ups @ 9:30 AM; share your current work period goal to Slack 
 - PM checkins: 
   - 1 PM quickie for afternoon goals etc.
   - 3:45 for EOD report 
