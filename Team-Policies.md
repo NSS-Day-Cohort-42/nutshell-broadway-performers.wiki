@@ -6,6 +6,10 @@
   - 1 PM Slack your status and/or plan for the rest of the day 
   - 3:45 for EOD report 
 
+# Authorship
+- All modules need to include author(s) and purpose of module at the top 
+- When you define a Custom Event, add its name to the Custom Event Library in the Documentation page
+
 # Breaks
 - Top of the hour: check-in, default for 10min break
 
