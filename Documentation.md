@@ -1,4 +1,29 @@
-# Components
+# Components (by type)
+## Actionables
+ ### "Add New" Button
+ ### "Save" Button
+ ### "Delete" Button
+## Data Providers
+   - Messages Provider
+   - Events Provider
+   - Friends Provider
+   - Articles Provider
+   - Tasks Provider
+   - Users Provider
+   - Weather Provider
+## Forms
+ ### "New" Form
+ - Registration Form
+ - Login Form 
+# Lists
+ - Public Chat Message List ("Chat")
+ - Events List ("Agenda")
+ - Tasks List ("To Do")
+ - Article List ("News")
+ - Friends List
+## Misc.
+ - Weather 
+
 # Style Guide
 # Group Resources
 ## Color Scheme
