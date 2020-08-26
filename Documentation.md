@@ -45,7 +45,7 @@
 # Custom Event Library
 EventHub target class = ".container"
 # Naming Conventions
-- Directories:
+- Directories: lowercase/
 - Module Files: CapitalCase.js
 - CSS Classes/IDs: .camelCase
 - Custom Events: "Target + Past-tense Event" (e.g. "addNewFriendButtonClicked")
