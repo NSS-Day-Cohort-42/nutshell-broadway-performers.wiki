@@ -37,7 +37,6 @@
  - Friends List
 ## Misc.
  - Weather 
-
 # Style Guide
 # Group Resources
 ## Color Scheme
@@ -46,6 +45,13 @@
 EventHub target class = ".container"
 # Naming Conventions
 - Directories: lowercase/
+  - events/
+  - weather/
+  - tasks/
+  - news/
+  - auth/
+  - friends/
+  - chat/
 - Module Files: CapitalCase.js
 - CSS Classes/IDs: .camelCase
 - Custom Events: "Target + Past-tense Event" (e.g. "addNewFriendButtonClicked")
