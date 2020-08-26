@@ -18,6 +18,7 @@
 - "Delete Article" Button
 - "Show Event Forecast" Button
 ## Data Providers
+Module Name = xDataProvider.js
 - Messages Provider
 - Events Provider
 - Friends Provider
