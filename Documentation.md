@@ -44,6 +44,7 @@ Module Name = xDataProvider.js
 ## Fonts
 # Custom Event Library
 EventHub target class = ".container"
+- "usersStateChanged"
 # Naming Conventions
 - Directories: lowercase/
   - events/
