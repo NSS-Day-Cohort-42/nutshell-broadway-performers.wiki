@@ -14,5 +14,15 @@ Travis
 * Templates for reuseable components? 
 * Forms render as modals/popups? 
 
-*
+Candidates for reusable code:
+- Data providers:
+  - getXs()
+  - useXs()
+  - saveX()
+  - deleteX()
+  - xs = []
+
+- Buttons:
+  - "Save" - dispatch 
+  - "Add" - dispatch "Add__ButtonClicked" Event
 
