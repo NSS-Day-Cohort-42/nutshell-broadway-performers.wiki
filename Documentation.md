@@ -1,16 +1,30 @@
 # Components (by type)
 ## Actionables
- ### "Add New" Button
- ### "Save" Button
- ### "Delete" Button
+ ### "Add New" Buttons
+ - "Add New Article" Button
+ - "Add New Event" Button
+ - "Add New Friend" Button
+ - "Add New Public Chat Message" Button
+ - "Add New Task" Button
+ ### "Save" Buttons
+- "Save Article" Button
+- "Save Event" Button
+- "Save Friend" Button
+- "Save Task" Button
+ ### "Delete" Buttons
+- "Delete Article" Button
+- "Delete Article" Button
+- "Delete Article" Button
+- "Delete Article" Button
+- "Show Event Forecast" Button
 ## Data Providers
-   - Messages Provider
-   - Events Provider
-   - Friends Provider
-   - Articles Provider
-   - Tasks Provider
-   - Users Provider
-   - Weather Provider
+- Messages Provider
+- Events Provider
+- Friends Provider
+- Articles Provider
+- Tasks Provider
+- Users Provider
+- Weather Provider
 ## Forms
  ### "New" Form
  - Registration Form
