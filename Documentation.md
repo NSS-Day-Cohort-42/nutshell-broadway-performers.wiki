@@ -6,6 +6,12 @@
  - "Add New Friend" Button - - targets <article> of class ".friends"
  - "Add New Public Chat Message" Button
  - "Add New Task" Button
+### New Entry Forms
+ - New Article Entry
+ - New Event Entry
+ - New Friend Entry
+ - New Pubic Chat Message Entry
+ - New Task Entry
  ### "Save" Buttons
 - "Save Article" Button
 - "Save Event" Button
