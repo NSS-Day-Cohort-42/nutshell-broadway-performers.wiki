@@ -3,7 +3,7 @@
  ### "Add New" Buttons
  - "Add New Article" Button 
  - "Add New Event" Button
- - "Add New Friend" Button - - targets <article> of class ".friends"
+ - "Add New Friend" Button - - targets <section> of class ".addFriend"
  - "Add New Public Chat Message" Button
  - "Add New Task" Button
 ### New Entry Forms
