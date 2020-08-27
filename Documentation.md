@@ -1,7 +1,7 @@
 # Components (by type)
 ## Actionables
  ### "Add New" Buttons
- - "Add New Article" Button
+ - "Add New Article" Button - targets <article> of class ".friends"
  - "Add New Event" Button
  - "Add New Friend" Button
  - "Add New Public Chat Message" Button
@@ -44,7 +44,9 @@ Module Name = xDataProvider.js
 ## Fonts
 # Custom Event Library
 EventHub target class = ".container"
-- "usersStateChanged"
+- "userAuthenticated"
+- "addNewFriendButtonClicked"
+- "usersStateChanged" _(not really a thing, all user updating is handled by stuff I didn't write in LoginForm.js and RegisterForm.js -Gavin)_
 # Naming Conventions
 - Directories: lowercase/
   - events/
