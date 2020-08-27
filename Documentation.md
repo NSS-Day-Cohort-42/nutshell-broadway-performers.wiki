@@ -1,9 +1,9 @@
 # Components (by type)
 ## Actionables
  ### "Add New" Buttons
- - "Add New Article" Button - targets <article> of class ".friends"
+ - "Add New Article" Button 
  - "Add New Event" Button
- - "Add New Friend" Button
+ - "Add New Friend" Button - - targets <article> of class ".friends"
  - "Add New Public Chat Message" Button
  - "Add New Task" Button
  ### "Save" Buttons
